@@ -1,0 +1,17 @@
+.app {
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.app h1 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.app p {
+  color: #666;
+  font-size: 16px;
+}
+
